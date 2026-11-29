@@ -1,7 +1,7 @@
 ---
 title: "Hackeo a Verisk: Inception dice tener 17,5 millones de contratos de seguros"
 description: "El grupo Inception asegura haber robado 1 TB a Verisk, el gigante de datos del seguro, con 17,5 millones de contratos de clientes. Verisk no lo confirma. Qué se sabe."
-date: 2026-11-29T13:24:00+01:00
+date: 2026-11-29T12:57:00+01:00
 category: noticias
 tags: [Verisk, Inception, filtración, seguros, extorsión, vishing, Estados Unidos]
 author: Redacción

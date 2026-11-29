@@ -2,7 +2,7 @@
 title: "Ciberataque al DWP británico: confirma un intento de acceso y sigue sin web"
 description: "El DWP británico confirma que el ciberataque fue un intento deliberado de acceso a sus sistemas. Sus portales siguen caídos, pero las pensiones se pagan. Qué se sabe."
 date: 2026-11-27T12:58:00+01:00
-updated: 2026-11-29T13:23:00+01:00
+updated: 2026-11-29T12:56:00+01:00
 category: noticias
 tags: [DWP, Reino Unido, ciberataque, pensiones, Universal Credit, NCSC, administración pública]
 author: Redacción
