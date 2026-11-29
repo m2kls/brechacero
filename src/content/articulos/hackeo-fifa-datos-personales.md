@@ -5,7 +5,6 @@ date: 2026-11-26T06:55:00+01:00
 category: noticias
 tags: [FIFA, hackeo, filtración, Handsome Boy Hacking Club, Microsoft 365, fútbol, extorsión]
 author: Redacción
-featured: true
 photo: "File:Home of FIFA - buiding and flags.jpg"
 imageAlt: "Sede de la FIFA en Zúrich con las banderas de las federaciones, organización afectada por el hackeo"
 ---
