@@ -1,7 +1,7 @@
 ---
 title: "NoName057(16): detenido en Burgos el reclutador de su primera célula en España"
 description: "La Policía Nacional detiene en Burgos al supuesto impulsor de la primera célula física de NoName057(16), grupo prorruso de ataques DDoS. Tenía armas y 5.000 balas."
-date: 2026-11-29T15:04:00+01:00
+date: 2026-11-29T14:58:00+01:00
 category: noticias
 tags: [NoName057(16), Policía Nacional, Burgos, hacktivismo prorruso, DDoS, terrorismo, España]
 author: Redacción

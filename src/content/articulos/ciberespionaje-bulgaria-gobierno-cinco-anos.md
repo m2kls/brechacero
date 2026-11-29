@@ -1,7 +1,7 @@
 ---
 title: "Ciberespionaje en Bulgaria: espiaron al Gobierno durante cinco años"
 description: "Bulgaria confirma que hackers espiaron sus sistemas de intercambio de documentos de 2021 a 2026 y se llevaron 130 GB, unos 62 millones de páginas. Qué se sabe."
-date: 2026-11-29T15:03:00+01:00
+date: 2026-11-29T14:57:00+01:00
 category: noticias
 tags: [Bulgaria, ciberespionaje, Gobierno, filtración, Unión Europea, ENISA]
 author: Redacción
