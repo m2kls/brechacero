@@ -1,7 +1,8 @@
 ---
-title: "Ciberataque al DWP británico: desconecta servicios de pensiones y ayudas"
-description: "Ciberataque al DWP, el ministerio británico de Pensiones: apaga servicios online por precaución, pero las pensiones se pagan. Qué se sabe y cómo evitar estafas."
+title: "Ciberataque al DWP británico: confirma un intento de acceso y sigue sin web"
+description: "El DWP británico confirma que el ciberataque fue un intento deliberado de acceso a sus sistemas. Sus portales siguen caídos, pero las pensiones se pagan. Qué se sabe."
 date: 2026-11-27T12:58:00+01:00
+updated: 2026-11-29T13:23:00+01:00
 category: noticias
 tags: [DWP, Reino Unido, ciberataque, pensiones, Universal Credit, NCSC, administración pública]
 author: Redacción
@@ -11,9 +12,17 @@ imageAlt: "Caxton House, sede en Londres del DWP, el ministerio británico afect
 
 El **Departamento de Trabajo y Pensiones del Reino Unido (DWP)** ha sufrido un **ciberataque** que le ha obligado a desconectar parte de sus servicios online. El ministerio lo comunicó la mañana del viernes 27 de noviembre en un breve aviso en GOV.UK: ha apagado "algunos servicios online del DWP como precaución" tras detectar un incidente que afecta a sus sistemas. Es una noticia relevante por el tamaño del organismo: el DWP es el mayor departamento del Gobierno británico por gasto y gestiona la pensión estatal y la mayoría de prestaciones sociales de millones de personas.
 
+## Actualización: el DWP confirma un ataque deliberado
+
+El sábado 28 de noviembre el ministerio dio por primera vez detalles del **ciberataque al DWP**. Un portavoz lo describió como "un intento de obtener acceso no autorizado a nuestros sistemas", es decir, un ataque deliberado y no un fallo técnico. El incidente se detectó la noche del jueves 26 y fue entonces cuando se apagaron por precaución los portales de la pensión estatal, el Universal Credit y la ayuda por discapacidad PIP, según la agencia PA. Más de 24 horas después varios seguían sin funcionar: el DWP ha restablecido sus sistemas internos para que la plantilla pueda trabajar, pero la parte que usan los ciudadanos continuaba caída, según The Guardian.
+
+El Gobierno mantiene que **no hay pruebas de que se hayan comprometido datos personales** y que los pagos siguen saliendo con normalidad. El DWP realiza unos 2,5 millones de pagos al día y los tramita con varios días de antelación; el ministro de Trabajo y Pensiones, Pat McFadden, ha negado que los retrasos que denuncian algunos usuarios tengan que ver con el ataque. Downing Street afirma que no hay indicios de que el atacante haya ido a por otros ministerios, y una fuente del Gobierno ha dicho que sigue abierta la investigación sobre quién está detrás. Por ahora ningún grupo lo ha reivindicado.
+
+La ICO, la autoridad británica de protección de datos, ha confirmado que está en contacto con el ministerio. El DWP también ha prometido que nadie será sancionado por no cumplir sus obligaciones con el servicio (por ejemplo, actualizar su diario del Universal Credit) mientras los sistemas estén caídos.
+
 ## Qué ha pasado en el DWP
 
-Por ahora la información oficial es escasa. El DWP no ha explicado qué tipo de incidente es (si se trata de ransomware, de un acceso no autorizado o de otra cosa), ni qué sistemas concretos se han visto afectados, ni cuándo se detectó. Tampoco ha dicho si se han robado datos personales.
+En su primer aviso, el viernes, la información oficial era escasa. El DWP no explicó qué tipo de incidente es (si se trata de ransomware, de un acceso no autorizado o de otra cosa), ni qué sistemas concretos se han visto afectados, ni cuándo se detectó, ni si se habían robado datos personales.
 
 Lo que sí ha confirmado es que trabaja con el **NCSC** (el Centro Nacional de Ciberseguridad británico) y con el **Centro de Coordinación Cibernética del Gobierno** para investigar lo ocurrido y recuperar los servicios "lo antes posible".
 
@@ -53,3 +62,5 @@ Actualizaremos esta información cuando el ministerio aclare el alcance del inci
 - [GOV.UK – Temporary disruption to some DWP online services](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services) (27/11/2026)
 - [The Record – British government takes services offline following 'cyber incident'](https://therecord.media/uk-department-work-pensions-cyber-incident)
 - [BusinessCloud – DWP services down following cyber attack](https://businesscloud.co.uk/news/dwp-services-down-following-cyber-attack/)
+- [KentOnline (PA) – DWP confirms it was targeted by cyber attack](https://www.kentonline.co.uk/news/national/dwp-confirms-it-was-targeted-by-cyber-attack-174891/) (28/11/2026)
+- [The Brief – UK Work and Pensions Department confirms cyber-attack as services go offline](https://www.thebrief.news/en/standard/article/48208/uk-work-and-pensions-department-confirms-cyber-attack-as-services-go-offline) (28/11/2026)
