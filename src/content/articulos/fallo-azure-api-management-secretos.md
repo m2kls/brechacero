@@ -2,8 +2,9 @@
 title: "Fallo en Azure API Management: roban secretos de clientes y llega a Equinor"
 description: "Un fallo en Azure API Management Classic se usó para robar claves y secretos, con Equinor y Skagerak Energi entre las víctimas. Qué versiones afecta y qué rotar ya."
 date: 2026-11-24T20:59:00+01:00
+updated: 2026-11-30T04:52:00+01:00
 category: vulnerabilidades
-tags: [Microsoft, Azure, Azure API Management, Equinor, Noruega, robo de credenciales, nube]
+tags: [Microsoft, Azure, Azure API Management, Equinor, Have I Been Pwned, robo de credenciales, nube]
 author: Redacción
 photo: "File:Wenatchee washington azure datacenter aerial 1.jpg"
 imageAlt: "Vista aérea de los centros de datos de Microsoft Azure en Wenatchee, Washington"
@@ -45,6 +46,12 @@ La recomendación de Microsoft y de la NSM coincide: dar por comprometido lo que
 
 Las organizaciones noruegas comprometidas deben avisar a la NSM. En España, las empresas pueden notificar el incidente a INCIBE-CERT y, si es una administración o un operador esencial, al CCN-CERT.
 
+## Actualización: Have I Been Pwned avisa a sus clientes de API
+
+El fallo ha salpicado también a [Have I Been Pwned](/saber-si-mi-contrasena-ha-sido-filtrada/), el servicio de Troy Hunt para saber si tu correo aparece en filtraciones. HIBP usa Azure API Management para gestionar las claves de su API y el 25 de noviembre escribió a todos los suscriptores con una clave activa: no puede confirmar si se vieron afectadas, pero lo considera "posible". No ha forzado el cambio para no romper integraciones y deja la decisión a cada cliente; cambiar la clave en su panel invalida la antigua al momento, así que hay que tener lista la nueva en todos los sitios donde se use.
+
+Hunt ha confirmado a iTnews que el correo es auténtico y no phishing, ha calificado de "exasperantemente vagos" los avisos de Microsoft, que solo se han enviado por Azure Service Health (referencia MZK9-GH0) y no en una página pública, y cree que para HIBP será probablemente "un no-incidente": no hay indicios de uso anómalo de claves y, en el peor caso, alguien habría podido consultar direcciones ya filtradas de un dominio. Microsoft, por su parte, ha ampliado su aviso: los secretos guardados en Azure Key Vault también pueden estar expuestos si APIM los referenciaba.
+
 ## Una semana complicada para la nube de Microsoft
 
 Es el segundo problema de seguridad en servicios gestionados de Microsoft en pocos días, después del [fallo en Microsoft Entra Connect Health](/fallo-microsoft-entra-connect-health/) que expuso datos de administradores de inquilinos. En los dos casos el cliente no podía evitar el fallo, solo limitar el daño, lo que refuerza una idea básica: los secretos deben tener los mínimos permisos posibles y caducar pronto. Si quieres repasar cómo se catalogan y priorizan estos fallos, lo explicamos en [qué es una CVE](/que-es-una-cve/).
@@ -57,3 +64,5 @@ Es el segundo problema de seguridad en servicios gestionados de Microsoft en poc
 - [NSM: medidas frente a la vulnerabilidad de Azure API Management (en noruego)](https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management)
 - [Microsoft Tech Community: Rotating credentials in Azure API Management](https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478)
 - [The Record: Cyberattack hits Norwegian energy giant Equinor](https://therecord.media/norway-equinor-cyberattack-energy)
+- [iTnews: Have I Been Pwned pwned by exploited Azure flaw? Probably not, founder says](https://www.itnews.com.au/news/have-i-been-pwned-pwned-by-exploited-azure-flaw-probably-not-founder-says-630687)
+- [IT-Connect: Azure API Management flaw exposes secrets, HIBP warns subscribers](https://www.it-connect.tech/azure-api-management-flaw-exposes-secrets-hibp-warns-subscribers/)
