@@ -5,7 +5,6 @@ date: 2026-12-01T08:56:00+01:00
 category: noticias
 tags: [tarjetas de crédito, SOCRadar, IA, pasarelas de pago, España, Strix, filtración de datos]
 author: Redacción
-featured: true
 photo: "File:Credit-cards (cropped).jpg"
 imageAlt: "Tarjetas de crédito, como las robadas con agentes de IA a pasarelas de pago de España y Reino Unido"
 ---
