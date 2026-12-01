@@ -1,8 +1,8 @@
 ---
-title: "Ciberataque con IA a Canadá: hackean el sistema de permisos de exportación militar"
-description: "Ciberataque con IA al Gobierno de Canadá: los intrusos entraron en NEXCOL, el sistema de permisos de exportación militar, y Ottawa avisa de cortes en webs."
+title: "Ciberataque con IA a Canadá: roban 125.000 archivos del sistema de exportación militar"
+description: "Ciberataque con IA a Canadá: unos 125.000 archivos y 4.600 personas y empresas afectadas en NEXCOL, el sistema de exportación militar. Defensa, también tocada."
 date: 2026-12-01T04:54:00+01:00
-updated: 2026-12-01T10:54:00+01:00
+updated: 2026-12-02T00:55:00+01:00
 category: noticias
 tags: [Canadá, ciberataque, NEXCOL, exportaciones militares, inteligencia artificial, administración pública, Centro Canadiense de Ciberseguridad, IA y seguridad]
 author: Redacción
@@ -11,6 +11,12 @@ imageAlt: "Bloque Central del Parlamento de Canadá en Ottawa, cuyo Gobierno ha 
 ---
 
 El Gobierno de Canadá ha detectado un ciberataque en el que los intrusos parecen haber usado herramientas de inteligencia artificial (IA) y ha avisado de que algunas de sus webs y servicios públicos pueden quedar fuera de línea de forma temporal. Lo anunció el lunes 30 de noviembre la Oficina del Director de Información del Gobierno (OCIO), dependiente de la Secretaría del Consejo del Tesoro, según recogen Associated Press y la agencia EFE. Es el tercer gobierno occidental que en pocas semanas atribuye a la IA parte de un ataque contra sus sistemas.
+
+## Actualización (1 de diciembre): 125.000 archivos y 4.600 afectados
+
+El caso ya tiene cifras. La ministra Anita Anand informó el martes 1 de diciembre de que el ataque a NEXCOL comprometió unos **125.000 documentos** y afecta a unas **4.600 personas y organizaciones**, a las que Global Affairs Canada ya ha contactado una por una, según CTV News. El primer ministro, Mark Carney, confirmó en el Parlamento "cierto compromiso de datos" ligado a actividad aparentemente automatizada con IA y avisó de que esta amenaza "solo va a aumentar". El ministro de Defensa, David McGuinty, admitió que hay "unos pocos" departamentos afectados, entre ellos el suyo, pero no quiso decir cuándo ocurrieron los ataques ni si hay datos personales de ciudadanos. Anand llevará el asunto a la reunión de ministros de Exteriores de la OTAN de este miércoles.
+
+Nuestra lectura: 125.000 documentos de un sistema que guarda solicitudes de exportación de armas, tecnología de doble uso, material nuclear y semiconductores son oro para el espionaje industrial y militar, aunque Ottawa no ha dicho qué ficheros concretos se llevaron. Los 4.600 afectados son sobre todo empresas exportadoras, así que lo previsible ahora son correos de phishing muy dirigidos que citen expedientes reales.
 
 ## Actualización: atacaron NEXCOL, el sistema de permisos de exportación militar
 
@@ -51,6 +57,8 @@ El Gobierno canadiense no ha dado plazos para terminar la investigación. Actual
 
 ## Fuentes
 
+- [CTV News (vía CP24): More than 125,000 files compromised in Global Affairs cyberattack: Anand](https://www.cp24.com/news/canada/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/)
+- [EFE (vía El Informador): Ciberataque a Canadá roba 125 mil archivos gubernamentales con posible uso de IA](https://www.informador.mx/internacional/ciberataque-a-canada-roba-125-mil-archivos-gubernamentales-con-posible-uso-de-ia-20261201-0122.html)
 - [Associated Press (vía Yahoo): Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline](https://www.yahoo.com/news/world/articles/canadian-government-detects-suspected-ai-024915287.html)
 - [EFE (vía Infobae): Canadá detecta un ciberataque con IA contra sus sistemas gubernamentales](https://www.infobae.com/america/agencias/2026/12/01/canada-detecta-un-ciberataque-con-ia-contra-sus-sistemas-gubernamentales/)
 - [The Hacker News: Hackers breach Canada's military export permit system in suspected AI-assisted attack](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html)
