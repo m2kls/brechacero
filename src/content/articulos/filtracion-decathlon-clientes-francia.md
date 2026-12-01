@@ -1,15 +1,18 @@
 ---
-title: "Filtración en Decathlon: expuestos datos de clientes de su web francesa"
-description: "Decathlon confirma una filtración en un proveedor externo: nombres, teléfonos y direcciones de entrega de clientes de decathlon.fr. Ojo a los SMS de falsos repartos."
+title: "Filtración en Decathlon: 137.500 clientes de su web francesa, en Have I Been Pwned"
+description: "La filtración de Decathlon en un proveedor expone a 137.500 clientes de decathlon.fr, ya en Have I Been Pwned. Comprueba tu correo y ojo a SMS de falsos repartos."
 date: 2026-11-28T12:56:00+01:00
+updated: 2026-12-01T06:56:00+01:00
 category: privacidad
-tags: [Decathlon, filtración, Francia, CNIL, smishing, datos personales]
+tags: [Decathlon, filtración, Have I Been Pwned, Francia, CNIL, smishing, datos personales]
 author: Redacción
 photo: "File:Magasin Decathlon Vareys - Viriat (FR01) - 2021-08-13 - 2.jpg"
 imageAlt: "Tienda Decathlon en Viriat (Francia); la filtración de Decathlon afecta a clientes de su web francesa"
 ---
 
 **Decathlon** ha confirmado una **filtración de datos de clientes** que compraron en su tienda online francesa. La cadena deportiva explica que el ataque no fue contra sus propios sistemas sino contra **uno de sus proveedores externos**, que sufrió un acceso no autorizado el 22 de noviembre. Al día siguiente, un vendedor que firma como "4me1" puso a la venta en un foro cuatro archivos con, según lo publicado, unos **163.000 registros y más de 137.000 correos electrónicos distintos**. Es la tercera vez en pocos años que la marca aparece ligada a una exposición de datos, y llega en plena semana de Black Friday, cuando más pedidos y más mensajes de reparto circulan.
+
+**Actualización (1 de diciembre):** el servicio **Have I Been Pwned** ha añadido la filtración de Decathlon a su base de datos con **137.500 correos electrónicos únicos** (137.550 exactamente, según Escudo Digital), procedentes de 163.646 registros de contacto y entrega y de un segundo archivo con 255.011 líneas de pedidos. Los registros más antiguos son de 2021. Ya puedes comprobar si tu correo está entre los afectados; te explicamos cómo en [cómo saber si tu contraseña o tu correo se han filtrado](/saber-si-mi-contrasena-ha-sido-filtrada/). Decathlon mantiene que no hay contraseñas ni datos bancarios y que la vía de entrada está cerrada.
 
 ## Qué datos de Decathlon se han filtrado
 
@@ -21,7 +24,7 @@ Decathlon asegura que su base de datos principal de cuentas de cliente no se ha 
 - Peso y medidas de los paquetes y nombres de almacenes internos.
 - En más de 4.100 registros, instrucciones de entrega que incluyen detalles de acceso al edificio o del portero automático.
 
-Uno de los archivos recogería más de 250.000 pedidos, con entregas programadas hasta el 28 de noviembre. Estas cifras proceden del vendedor y de quienes han revisado la muestra; Decathlon no ha dado un número oficial de afectados. La empresa ha dicho que cortó de inmediato el acceso comprometido, que avisará por correo a los clientes afectados y que comunicará el incidente a la **CNIL**, la autoridad francesa de protección de datos.
+Uno de los archivos recogería más de 250.000 pedidos, con entregas programadas hasta el 28 de noviembre. Estas cifras proceden del vendedor y de quienes han revisado la muestra; Decathlon no ha dado un número oficial de afectados, aunque la cifra de Have I Been Pwned (137.500 correos) coincide con la del vendedor. La empresa ha dicho que cortó de inmediato el acceso comprometido, que avisará por correo a los clientes afectados y que comunicará el incidente a la **CNIL**, la autoridad francesa de protección de datos.
 
 ## ¿Afecta a clientes de España?
 
@@ -44,4 +47,6 @@ Las instrucciones de acceso al edificio también son delicadas: no son una llave
 
 - [teiss: Decathlon confirms customer data exposed in breach at external service provider](https://www.teiss.co.uk/news/decathlon-confirms-customer-data-exposed-in-breach-at-external-service-provider-18523)
 - [MLQ.ai: Decathlon confirms a breach at an outside provider exposed French online customers' names, phone numbers and addresses](https://mlq.ai/news/decathlon-confirms-a-breach-at-an-outside-provider-exposed-french-online-customers-names-phone-numbers-and-addresses/)
+- [Escudo Digital: Una brecha en un proveedor de Decathlon expone los datos de más de 137.500 clientes](https://www.escudodigital.com/ciberseguridad/decathlon-brecha-datos-clientes.html)
+- [Have I Been Pwned](https://haveibeenpwned.com/)
 - [Sporting Goods Intelligence Europe: Decathlon France confirms customer data breach](https://www.sgieurope.com/e-commerce/decathlon-france-confirms-customer-data-breach/124447.article)
