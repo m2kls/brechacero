@@ -2,15 +2,17 @@
 import Page from '../layouts/Page.astro';
 import { SITE } from '../config';
 const o = SITE.owner;
+const ig = SITE.social.instagram;
 ---
 <Page title="Aviso legal" description="Aviso legal e información del titular del sitio.">
   <h2>1. Datos del titular</h2>
   <p>En cumplimiento de la Ley 34/2002, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se informa:</p>
   <ul>
-    <li>Titular: {o.name}</li>
-    <li>NIF: {o.nif}</li>
-    <li>Domicilio: {o.address}</li>
-    <li>Correo electrónico: {o.email}</li>
+    {o.name && <li>Titular: {o.name}</li>}
+    {o.nif && <li>NIF: {o.nif}</li>}
+    {o.address && <li>Domicilio: {o.address}</li>}
+    {o.email && <li>Correo electrónico: <a href={`mailto:${o.email}`}>{o.email}</a></li>}
+    {ig && <li>Instagram: <a href={ig} rel="noopener">@brechaceroinfo</a></li>}
     <li>Sitio web: {SITE.url}</li>
   </ul>
   <h2>2. Objeto</h2>

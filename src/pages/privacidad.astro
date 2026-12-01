@@ -2,10 +2,11 @@
 import Page from '../layouts/Page.astro';
 import { SITE } from '../config';
 const o = SITE.owner;
+const contacto = o.email ? o.email : 'la página de contacto';
 ---
 <Page title="Política de privacidad" description="Cómo tratamos tus datos personales.">
   <h2>Responsable del tratamiento</h2>
-  <p>{o.name} ({o.nif}). Contacto: {o.email}.</p>
+  <p>{o.name ? <>{o.name}{o.nif && ` (NIF ${o.nif})`}, titular de {SITE.name}.</> : <>El titular de {SITE.name}, identificado en el <a href="/aviso-legal/">aviso legal</a>.</>} Contacto: {o.email ? <a href={`mailto:${o.email}`}>{o.email}</a> : <a href="/contacto/">página de contacto</a>}.</p>
   <h2>Qué datos tratamos y para qué</h2>
   <ul>
     <li><strong>Correos que nos envías</strong>: para responderte. Base legal: tu consentimiento al escribirnos. Se conservan el tiempo necesario para atender la consulta.</li>
@@ -18,5 +19,5 @@ const o = SITE.owner;
   <h2>Seguridad</h2>
   <p>La web es estática: no tiene registro de usuarios, comentarios ni formularios, así que no guardamos bases de datos con información personal. Toda la navegación va cifrada (HTTPS).</p>
   <h2>Tus derechos</h2>
-  <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a {o.email}. También puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="nofollow noopener">aepd.es</a>).</p>
+  <p>Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a {contacto}. También puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="nofollow noopener">aepd.es</a>).</p>
 </Page>

@@ -3,6 +3,10 @@
 Instrucciones que sigue la tarea programada (cada 2 horas) para publicar noticias.
 Cualquier persona que edite la web también puede usarlas como guía de estilo.
 
+> **Cambio del 1-dic-2026 (decisión de pco, para conseguir AdSense):** máximo **8 noticias al día**, muy trabajadas
+> y con contenido audiovisual propio (apartado 4b). Esto **sustituye** cualquier indicación del encargo de la tarea
+> programada que diga "varias por ejecución", "2–5, hasta 6" o "no hay límite diario".
+
 ## 1. Decidir si hay algo que publicar
 
 1. Mira qué se ha publicado ya: `ls src/content/articulos/` y los títulos de los últimos 3 días
@@ -20,9 +24,11 @@ Cualquier persona que edite la web también puede usarlas como guía de estilo.
    - **Prioridad media**: parches importantes, nuevos informes o estudios relevantes, operaciones policiales,
      novedades de privacidad o regulación, herramientas o técnicas defensivas nuevas, noticias de la industria.
    - **Interesante**: historias curiosas o didácticas del sector que encajen con la web (formación, CTF, Linux, IA y seguridad).
-4. Publica **varias noticias por ejecución** (lo normal, 2–5; hasta 6 si hay mucha actualidad). No hay límite diario.
-   Cada artículo debe tener información nueva y real, fuentes y valor para el lector: si una franja solo tiene temas flojos o
-   repetidos, publica menos o ninguno. Nunca dos artículos casi iguales ni "relleno": eso sí perjudica en Google y en AdSense.
+4. **Máximo 8 noticias al día** (contando desde las 00:00 de Madrid; mira cuántas hay ya con `grep -l "^date: $(TZ=Europe/Madrid date +%F)" src/content/articulos/*.md | wc -l`).
+   Por ejecución, normalmente 0–2. Elige solo las más importantes: es mejor una noticia muy trabajada que tres resúmenes.
+   Si una franja solo tiene temas flojos o repetidos, no publiques nada. Nunca dos artículos casi iguales ni "relleno":
+   eso es lo que hace que AdSense rechace la web por contenido de poco valor.
+   Si queda hueco al final del día, una guía práctica o explicación original vale más que otra noticia menor.
 
 ## 2. Línea editorial (obligatoria)
 
@@ -34,6 +40,12 @@ Cualquier persona que edite la web también puede usarlas como guía de estilo.
   como mucho una cita corta entre comillas y atribuida.
 - Tono de periodista tecnológico: frases claras, sin exageraciones, sin "en el mundo actual",
   sin listas de emojis, pocas negritas.
+- **Valor propio (requisito de AdSense)**: cada noticia debe aportar algo que no esté en la fuente: contexto
+  (casos parecidos ya publicados en la web, antecedentes de la empresa o del grupo), qué significa para lectores
+  en España o en español, y pasos concretos para protegerse. Incluye siempre una sección `## Qué significa` o
+  `## Nuestra lectura` con 1–2 párrafos de análisis propio. Una noticia que solo resume la fuente no se publica.
+- Nunca reproducir datos personales filtrados (nombres, DNI, correos, capturas de las bases de datos) ni enlazar
+  a la filtración o a sitios de extorsión, aunque otros medios lo hagan.
 - Extensión: 450–900 palabras. Estructura con `##`: qué ha pasado, a quién afecta,
   qué hacer / cómo protegerse, y al final `## Fuentes` con enlaces.
 - Enlazar 1–2 artículos propios relacionados (p. ej. `/proteger-cuentas-contrasenas-2fa/`,
@@ -103,6 +115,22 @@ concreto, una foto genérica pertinente (centro de datos, portátil, móvil…).
 **Nunca** uses fotos de las webs de noticias ni de Google Imágenes: tienen copyright.
 Si Commons no responde, deja el artículo sin `image` (se usa la portada ilustrada) y
 no generes una portada nueva.
+
+## 4b. Contenido audiovisual de cada noticia (obligatorio)
+
+Cada noticia lleva, además de la foto real del apartado 4:
+
+1. **Un gráfico propio** dentro del texto, hecho para esa noticia: cronología, cifras clave, mapa de afectados,
+   esquema de cómo funciona el ataque o tabla de versiones afectadas/parcheadas. Genéralo con Python (Pillow o
+   matplotlib) con los colores de la web (tinta #0f1115, blanco, azul #2340d6, amarillo #ffd23f), 1200 px de ancho,
+   texto legible en móvil. Guárdalo en `public/img/articulos/<slug>-<tema>.png` (ejemplo: `cyberleek-cronologia.png`)
+   e insértalo en el cuerpo con `![Descripción útil](/img/articulos/<slug>-<tema>.png)` y un pie en cursiva debajo:
+   `*Gráfico: Brecha Cero, con datos de <fuente>.*` Revisa la imagen antes de publicar (sin textos cortados ni solapados).
+2. **Un vídeo relacionado cuando exista**: un vídeo de YouTube que explique o muestre el tema (canal oficial de la
+   empresa o del fabricante, INCIBE/OSI, CCN-CERT, Europol, un medio reconocido o un divulgador serio). Ponlo con los
+   campos `video: "<ID>"`, `videoTitle` y `videoSource`. Comprueba que el ID existe y que el vídeo trata de verdad del
+   tema (no basta con el título). Nunca vídeos que enseñen a atacar o que muestren datos filtrados. Si no hay ninguno
+   adecuado, no pongas vídeo: un vídeo que no encaja es peor que ninguno.
 
 ## 5. Comprobar y publicar
 

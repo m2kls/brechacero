@@ -8,14 +8,16 @@ export const SITE = {
   description:
     'Noticias, análisis y guías de ciberseguridad, hacking ético, Linux y privacidad en español. Divulgación con enfoque defensivo.',
   lang: 'es',
-  // Datos del titular para el aviso legal (OBLIGATORIO rellenar antes de publicar)
+  // Datos del titular para el aviso legal y la privacidad.
+  // Los campos vacíos no se muestran en la web (nunca dejar textos de plantilla).
   owner: {
-    name: '[TU NOMBRE COMPLETO]',
-    nif: '[TU NIF/DNI]',
-    address: '[TU DIRECCIÓN O LOCALIDAD]',
-    email: 'contacto@brechacero.es',
+    name: '',
+    nif: '',
+    address: '',
+    email: '',
   },
   social: {
+    instagram: 'https://www.instagram.com/brechaceroinfo/',
     x: '',        // p.ej. https://x.com/brechacero
     youtube: '',
     github: '',
