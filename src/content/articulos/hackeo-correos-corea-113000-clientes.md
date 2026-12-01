@@ -1,13 +1,16 @@
 ---
-title: "Hackeo a Correos de Corea: datos de 113.855 clientes expuestos"
-description: "Korea Post confirma el hackeo de su oficina de correos en internet: nombres, direcciones y móviles de 113.855 clientes en un solo día analizado. Qué se sabe."
+title: "Hackeo a Correos de Corea: los afectados suben a 730.000"
+description: "Korea Post eleva a más de 730.000 los afectados por el hackeo de su oficina de correos en internet: nombres, direcciones y móviles de envíos certificados."
 date: 2026-11-28T16:56:00+01:00
+updated: 2026-12-01T02:58:00+01:00
 category: noticias
 tags: [Korea Post, Corea del Sur, filtración de datos, hackeo, smishing, servicios postales]
 author: Redacción
 photo: "File:Korea post-box.jpg"
 imageAlt: "Buzón de Korea Post en Changwon, Corea del Sur, cuyo servicio de correos en internet ha sufrido un hackeo"
 ---
+
+**Actualización (1 de diciembre):** el análisis completo ha multiplicado por más de seis la cifra inicial. Según anunciaron el 30 de noviembre Korea Post y el Ministerio de Ciencia y TIC, recogido por Boannews y Segye Ilbo, los datos de **más de 730.000 personas** quedaron expuestos entre el 17 y el 24 de noviembre, frente a las 113.855 del primer recuento de un solo día. Afectan a remitentes y destinatarios de envíos certificados (nombre, dirección y teléfono) y, según el organismo, no incluyen datos financieros. Con KEPCO (1,52 millones), el total de las dos filtraciones públicas recientes ronda los 2,25 millones de personas.
 
 El servicio postal estatal de Corea del Sur, Korea Post (우정사업본부), ha confirmado este sábado 28 de noviembre un **hackeo a su oficina de correos en internet** que ha expuesto los datos personales de al menos 113.855 clientes. La cifra corresponde solo a un día de los ocho que abarca el ataque, así que el número final de afectados puede crecer cuando termine el análisis. Es otra filtración más en un otoño especialmente duro para Corea del Sur, después de los casos de la eléctrica KEPCO o el exchange Bithumb.
 
@@ -59,6 +62,9 @@ En nuestra guía sobre [cómo detectar phishing](/como-detectar-phishing/) tiene
 El incidente afecta a clientes del servicio postal surcoreano, por lo que no hay afectados conocidos en España salvo quienes hayan recibido envíos certificados en Corea del Sur esos días. Lo interesante del caso es el vector: una función secundaria y pensada para la comodidad del usuario, accesible sin registro, acabó dando acceso a datos de cientos de miles de envíos. Es un patrón que se repite en muchas filtraciones y que conviene revisar en cualquier servicio que muestre datos personales a usuarios no identificados.
 
 ## Fuentes
+
+- [Boannews: 인터넷우체국 해킹 개인정보 유출 73만여명 (1 de diciembre)](https://www.boannews.com/news/articleView.html?idxno=147652)
+- [Segye Ilbo: ‘우체국 해킹’ 73만명 주소·전화번호 털렸다](https://www.segye.com/newsView/20261130519376)
 
 - [Hankyung: 인터넷우체국도 개인정보 털렸다…하루치만 11만여명](https://www.hankyung.com/article/2026112858107)
 - [SBS: 인터넷 우체국 개인정보 유출…하루 치만 11만 3천여 명](https://news.sbs.co.kr/news/endPage.do?news_id=N1008867917)

@@ -5,7 +5,6 @@ date: 2026-11-29T22:57:00+01:00
 category: noticias
 tags: [Sanitas, MiSanitas, ciberataque, filtración de datos, datos de salud, AEPD, España]
 author: Redacción
-featured: true
 photo: "File:Sede de Sanitas (Madrid) 01.jpg"
 imageAlt: "Sede de Sanitas en Madrid, aseguradora que ha confirmado un ciberataque a su app MiSanitas"
 ---

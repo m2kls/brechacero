@@ -1,13 +1,16 @@
 ---
-title: "Ciberataque a Turnitin: acceso no autorizado a sistemas de sus clientes"
-description: "Turnitin, el detector de plagio de miles de universidades, confirma un ciberataque contra sistemas de cara al cliente. Qué se sabe y qué deben vigilar alumnos y centros."
+title: "Ciberataque a Turnitin: los atacantes estuvieron dentro siete semanas"
+description: "Turnitin confirma que los atacantes estuvieron en sus sistemas del 1 de octubre al 23 de noviembre y expusieron nombres y correos. Qué deben hacer los centros."
 date: 2026-11-25T02:57:00+01:00
+updated: 2026-12-01T02:58:00+01:00
 category: noticias
 tags: [Turnitin, ciberataque, universidades, educación, filtración de datos, phishing]
 author: Redacción
 photo: "File:Screenshot of article gone through turnitin.png"
 imageAlt: "Captura del informe de Turnitin sobre un texto analizado, plataforma afectada por el ciberataque"
 ---
+
+**Actualización (1 de diciembre):** en una segunda carta del 30 de noviembre, el consejero delegado Chris Caren confirma que los atacantes tuvieron acceso **del 1 de octubre al 23 de noviembre**, más de siete semanas, a sistemas que dan servicio a Similarity, SimCheck, iThenticate y Turnitin Feedback Studio, aprovechando fallos en algunas funciones de la aplicación que ya se han corregido. Los datos expuestos pueden incluir **nombres y correos electrónicos** de una parte de los usuarios. Turnitin dice no tener indicios de que se accediera a los trabajos de los alumnos, y ExamSoft, Gradescope, LiftUpp y ProctorExam no se vieron afectados. La firma Kroll investiga el caso; cada institución afectada recibirá una notificación formal antes del 14 de diciembre y tendrá hasta el 8 de enero de 2027 para decidir si avisa ella a sus usuarios o lo hace Turnitin. No se ha dado el número total de afectados.
 
 Turnitin, la plataforma de detección de plagio y de textos escritos con IA que usan universidades y colegios de medio mundo, ha confirmado un ciberataque. Su consejero delegado, Chris Caren, envió el 23 de noviembre una carta a los clientes en la que explica que la empresa "identificó actividad no autorizada que afecta a determinados sistemas de Turnitin de cara al cliente". La compañía no ha aclarado todavía qué datos se han visto comprometidos ni a cuántas personas afecta, pero el alcance potencial es enorme: sus servicios se usan en más de 16.000 instituciones de 185 países, también en España.
 
@@ -39,6 +42,9 @@ Para los responsables de TI de universidades, conviene revisar las integraciones
 Turnitin se ha comprometido a informar a medida que avance la investigación. Actualizaremos esta noticia si confirma qué datos se han visto afectados o si algún grupo reivindica el ataque.
 
 ## Fuentes
+
+- [Turnitin: carta del CEO Chris Caren a los clientes (30 de noviembre de 2026)](https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-30-November-2026)
+- [BleepingComputer: Turnitin confirms student data exposed in education platform breach](https://www.bleepingcomputer.com/news/security/turnitin-confirms-student-data-exposed-in-education-platform-breach/)
 
 - [Turnitin: carta del CEO Chris Caren a los clientes (23 de noviembre de 2026)](https://helpcenter.turnitin.com/hc/en-us/articles/50603173309197-Letter-from-Turnitin-CEO-Chris-Caren-to-customers-on-23-November-2026)
 - [BleepingComputer: Turnitin discloses cyberattack affecting customer-facing systems](https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/)
