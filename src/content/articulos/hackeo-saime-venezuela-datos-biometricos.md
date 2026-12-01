@@ -2,8 +2,9 @@
 title: "Hackeo al Saime: amenazan con publicar las huellas de los venezolanos"
 description: "Hackeo al Saime de Venezuela: un atacante dice haber cifrado sus bases de datos y da 15 días antes de publicar datos biométricos. Qué se sabe y qué hacer."
 date: 2026-11-30T02:55:00+01:00
+updated: 2026-12-01T14:57:00+01:00
 category: noticias
-tags: [Saime, Venezuela, ransomware, datos biométricos, filtración, VE Sin Filtro, MinCyT]
+tags: [Saime, CNE, Venezuela, ransomware, datos biométricos, filtración, VE Sin Filtro, MinCyT]
 author: Redacción
 photo: "File:Pasaporte Venezolano Mercosur.jpeg"
 imageAlt: "Pasaporte venezolano, documento que expide el Saime, afectado por un presunto hackeo"
@@ -38,6 +39,12 @@ El riesgo práctico depende de qué se haya llevado exactamente el atacante. Las
 
 No es la primera vez que pasa algo así en la región ni fuera de ella: el caso de [eCitizen en Kenia, con datos de 32 millones de personas publicados](/filtracion-ecitizen-kenia-32-millones/), muestra cómo una filtración de un registro estatal acaba circulando durante años.
 
+## Actualización (1 de diciembre): ofrecen otra base con datos del CNE y del PSUV
+
+El martes 1 de diciembre, VE Sin Filtro alertó de una nueva amenaza. Un actor distinto al del Saime ofrece una base de datos que, según la ONG, reúne información de unos **30 millones de venezolanos**: nombre completo, cédula, fecha de nacimiento, centro de votación asignado, teléfono y datos políticos, como la militancia en el PSUV, la participación en las UBCH o los registros de "jefes de calle". El vendedor asegura que combina datos del Consejo Nacional Electoral (CNE), del Saime y de estructuras internas del partido de Gobierno.
+
+La valoración de VE Sin Filtro es prudente: el material parece sobre todo **información antigua recopilada de filtraciones anteriores**. Los datos de centros de votación se podían consultar sin límite en el portal del CNE antes de que se retirara, y hace años incluso se vendían en CD. Además, esta base no incluye datos biométricos, por lo que no parece una extracción reciente de los sistemas de identificación. Aun así, su combinación con datos políticos la hace especialmente sensible y útil para estafas y presiones dirigidas.
+
 ## ¿Estoy afectado? Qué pueden hacer los venezolanos
 
 Mientras no haya confirmación oficial, conviene actuar como si los datos de identidad pudieran estar expuestos:
@@ -54,4 +61,6 @@ Lo más importante será lo que pase cuando venza el plazo de 15 días que ha da
 
 - [TalCual: VE Sin Filtro alerta sobre ola de ataques informáticos a sistemas del Saime y alcaldías](https://talcualdigital.com/noticias/ve-sin-filtro-alerta-sobre-ola-de-ataques-informaticos-a-sistemas-del-saime-y-alcaldias/)
 - [Runrun.es: Alertan sobre presunto hackeo al Saime y filtración de datos en entes públicos](https://runrun.es/noticias/626659/alertan-sobre-presunto-hackeo-al-saime-y-filtracion-de-datos-en-entes-publicos/)
+- [Descifrado: Ve Sin Filtro alerta de nueva amenaza con datos del CNE y PSUV](https://www.descifrado.com/2026/12/01/siguen-las-filtraciones-ve-sin-filtro-alerta-de-nueva-amenaza-con-datos-del-cne-y-psuv/)
+- [VE Sin Filtro en X: aviso sobre la base de datos del CNE y el PSUV](https://x.com/vesinfiltro/status/2127632910991741239)
 - [Diario Primicia: ONG alerta sobre presunto ataque informático a sistemas del Saime](https://primicia.com.ve/nacion/ong-alerta-sobre-presunto-ataque-informatico-a-sistemas-del-saime/)
