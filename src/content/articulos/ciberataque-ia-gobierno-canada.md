@@ -1,15 +1,24 @@
 ---
-title: "Ciberataque con IA al Gobierno de Canadá: avisa de que apagará webs públicas"
-description: "Ciberataque con IA al Gobierno de Canadá: detecta accesos no autorizados en sus redes y avisa de que algunas webs y servicios podrán caer. Qué se sabe."
+title: "Ciberataque con IA a Canadá: hackean el sistema de permisos de exportación militar"
+description: "Ciberataque con IA al Gobierno de Canadá: los intrusos entraron en NEXCOL, el sistema de permisos de exportación militar, y Ottawa avisa de cortes en webs."
 date: 2026-12-01T04:54:00+01:00
+updated: 2026-12-01T10:54:00+01:00
 category: noticias
-tags: [Canadá, ciberataque, inteligencia artificial, administración pública, Centro Canadiense de Ciberseguridad, IA y seguridad]
+tags: [Canadá, ciberataque, NEXCOL, exportaciones militares, inteligencia artificial, administración pública, Centro Canadiense de Ciberseguridad, IA y seguridad]
 author: Redacción
 photo: "File:Centre Block - Parliament Hill.jpg"
 imageAlt: "Bloque Central del Parlamento de Canadá en Ottawa, cuyo Gobierno ha detectado un ciberataque con IA"
 ---
 
 El Gobierno de Canadá ha detectado un ciberataque en el que los intrusos parecen haber usado herramientas de inteligencia artificial (IA) y ha avisado de que algunas de sus webs y servicios públicos pueden quedar fuera de línea de forma temporal. Lo anunció el lunes 30 de noviembre la Oficina del Director de Información del Gobierno (OCIO), dependiente de la Secretaría del Consejo del Tesoro, según recogen Associated Press y la agencia EFE. Es el tercer gobierno occidental que en pocas semanas atribuye a la IA parte de un ataque contra sus sistemas.
+
+## Actualización: atacaron NEXCOL, el sistema de permisos de exportación militar
+
+El Gobierno canadiense ha concretado uno de los sistemas afectados. La ministra de Asuntos Exteriores, Anita Anand, confirmó el lunes 30 de noviembre que los intrusos accedieron a **NEXCOL** (New Export Controls Online), la plataforma de Global Affairs Canada con la que las empresas solicitan permisos para exportar material militar y tecnologías de doble uso. Solo en 2025 tramitó 5.724 solicitudes.
+
+Según The Cyber Express, el departamento detectó el acceso el 25 de noviembre, desconectó la plataforma y la restableció el sábado 28. Ottawa no ha dicho si se han robado datos ni quién está detrás, pero ha pedido a sus funcionarios que contacten con los usuarios afectados. La sospecha del uso de IA sigue sin pruebas públicas: algunos medios han recordado que el Centro Canadiense de Ciberseguridad alertó el 21 de noviembre de herramientas como ARTEX, CyberStrikeAI o PentAGI, pero ningún comunicado oficial las relaciona con este caso.
+
+Para las empresas con cuenta en NEXCOL, la recomendación es entrar escribiendo la dirección o desde un marcador y verificar por un canal conocido cualquier contacto que diga venir del servicio de ayuda: la información de un sistema de exportaciones de defensa es muy atractiva para el espionaje y para campañas de phishing dirigidas.
 
 ## Qué ha dicho el Gobierno de Canadá sobre el ciberataque con IA
 
@@ -44,4 +53,6 @@ El Gobierno canadiense no ha dado plazos para terminar la investigación. Actual
 
 - [Associated Press (vía Yahoo): Canadian government detects suspected AI-assisted cyberattack, warns some services may go offline](https://www.yahoo.com/news/world/articles/canadian-government-detects-suspected-ai-024915287.html)
 - [EFE (vía Infobae): Canadá detecta un ciberataque con IA contra sus sistemas gubernamentales](https://www.infobae.com/america/agencias/2026/12/01/canada-detecta-un-ciberataque-con-ia-contra-sus-sistemas-gubernamentales/)
+- [The Hacker News: Hackers breach Canada's military export permit system in suspected AI-assisted attack](https://thehackernews.com/2026/12/hackers-breach-canadas-military-export.html)
+- [The Cyber Express: AI-enabled cyberattacks hit Canada, export portal breached](https://thecyberexpress.com/ai-enabled-cyberattacks-hit-canada/)
 - [Centro Canadiense de Ciberseguridad](https://www.cyber.gc.ca/en/news-events)
