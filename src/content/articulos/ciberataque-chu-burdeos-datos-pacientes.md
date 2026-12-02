@@ -5,7 +5,6 @@ date: 2026-12-01T12:57:00+01:00
 category: noticias
 tags: [CHU de Burdeos, Francia, Scarlettgroup, datos sanitarios, ransomware, CNIL]
 author: Redacción
-featured: true
 photo: "File:Bordeaux - Hôpital Pellegrin - Chapelle 5.jpg"
 imageAlt: "Hospital Pellegrin, sede principal del CHU de Burdeos, que ha sufrido un ciberataque con robo de datos de pacientes"
 ---
