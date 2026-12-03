@@ -1,7 +1,8 @@
 ---
-title: "Hackeo de pCloud Pass: el gestor de contraseñas confirma un ataque"
-description: "pCloud confirma el hackeo de su gestor de contraseñas pCloud Pass tras una oleada de avisos de inicio de sesión sospechosos. Qué se ha expuesto y qué hacer ahora."
+title: "Hackeo de pCloud Pass: los atacantes se llevaron bóvedas cifradas"
+description: "pCloud admite ahora que en el hackeo de pCloud Pass se robaron copias cifradas de bóvedas, además de correos. Qué riesgo hay y qué hacer ahora."
 date: 2026-11-27T20:50:00+01:00
+updated: 2026-12-04T00:54:00+01:00
 category: noticias
 tags: [pCloud, pCloud Pass, gestor de contraseñas, filtración, phishing, Suiza]
 author: Redacción
@@ -10,6 +11,8 @@ imageAlt: "Persona leyendo el correo de noche, como los usuarios que recibieron 
 ---
 
 El hackeo de pCloud Pass, el gestor de contraseñas de la empresa suiza de almacenamiento en la nube pCloud, está confirmado. Durante la noche del 26 al 27 de noviembre, muchos usuarios recibieron correos que avisaban de un inicio de sesión desde un "dispositivo nuevo" que no reconocían. Horas después, la compañía admitió en su cuenta oficial de Reddit que había sufrido un ataque contra pCloud Pass, que lo había "contenido rápidamente" y que se habían expuesto las direcciones de correo de un número pequeño de usuarios. Según pCloud, las contraseñas guardadas en las bóvedas siguen a salvo.
+
+> **Actualización (4 de diciembre):** pCloud ha cambiado su versión. En un nuevo aviso por correo a los afectados, recogido por BleepingComputer y TechRadar, reconoce que los atacantes **se llevaron copias completamente cifradas de las bóvedas** de algunos usuarios, además de sus direcciones de correo. Antes había dicho que las bóvedas no se habían tocado. La empresa insiste en que detectó y cortó la intrusión en horas, que nunca recibe ni guarda la contraseña maestra y que sin ella los datos no se pueden leer. Aun así, recomienda cambiar la contraseña maestra si se usa en otros servicios y renovar las de las cuentas críticas, como el correo y la banca.
 
 Es el segundo incidente en un gestor de contraseñas conocido en pocos días, después del [hackeo de 1Password a través del GitHub de un empleado](/hackeo-1password-github-datos-clientes/), y vuelve a poner el foco en los servicios que custodian las credenciales más sensibles.
 
@@ -23,9 +26,13 @@ La empresa explicó después que la intrusión se limitó a pCloud Pass y que su
 
 ## ¿Estoy afectado por el hackeo de pCloud?
 
-pCloud no ha dicho cuántas cuentas se han visto afectadas, cómo entró el atacante ni por qué los avisos mostraban direcciones e infraestructura internas. Tampoco ha aclarado si el intruso llegó a descargar copias cifradas de bóvedas. Si usas pCloud Pass y recibiste uno de esos correos, da por hecho que tu dirección está en manos del atacante.
+pCloud no ha dicho cuántas cuentas se han visto afectadas, cómo entró el atacante ni por qué los avisos mostraban direcciones e infraestructura internas. En su primer comunicado tampoco aclaró si el intruso había descargado copias cifradas de bóvedas; ahora ha confirmado que sí, al menos en algunos casos. Si usas pCloud Pass y recibiste uno de esos correos, da por hecho que tu dirección está en manos del atacante.
 
 El riesgo inmediato es el phishing. Con una lista de correos de usuarios reales de un gestor de contraseñas, es fácil enviar mensajes que imiten a pCloud y pidan "verificar la cuenta", restablecer la contraseña maestra o introducir las palabras de recuperación. La propia empresa ha recordado que nunca pedirá la contraseña maestra ni las palabras de recuperación por correo, teléfono o chat.
+
+## Qué cambia con el robo de las bóvedas cifradas
+
+Una bóveda cifrada robada no se abre sola, pero el atacante puede intentar adivinar la contraseña maestra sin límite de intentos y sin que la empresa se entere, porque ya trabaja con su propia copia. Es lo que ocurrió con LastPass en 2022: años después, algunas de aquellas bóvedas se descifraron y se usaron para vaciar monederos de criptomonedas de víctimas con contraseñas maestras débiles. Por eso la única defensa real es que tu contraseña maestra sea larga y única. Si la tuya es corta, reutilizada o la creaste hace años, cámbiala ya y, después, cambia también las contraseñas más importantes guardadas en la bóveda, empezando por el correo y el banco.
 
 ## Qué hacer si usas pCloud Pass
 
@@ -38,6 +45,9 @@ El riesgo inmediato es el phishing. Con una lista de correos de usuarios reales 
 Si después de esto te planteas cambiar de servicio, en nuestra comparativa de los [mejores gestores de contraseñas](/mejores-gestores-de-contrasenas/) explicamos qué mirar: cifrado de extremo a extremo auditado, historial de incidentes y transparencia cuando algo sale mal. Ningún gestor es invulnerable; lo que marca la diferencia es que una brecha en la empresa no permita leer tus contraseñas.
 
 ## Fuentes
+
+- [BleepingComputer: pCloud confirms hackers accessed encrypted password vaults](https://www.bleepingcomputer.com/news/security/pcloud-confirms-hackers-accessed-encrypted-password-vaults/)
+- [TechRadar: pCloud admits recent breach saw hackers gain access to encrypted password vaults](https://www.techradar.com/pro/security/pcloud-admits-recent-breach-saw-hackers-gain-access-to-encrypted-password-vaults)
 
 - [BleepingComputer: pCloud confirms password manager hack after suspicious login alerts](https://www.bleepingcomputer.com/news/security/pcloud-confirms-password-manager-hack-after-suspicious-login-alerts/)
 - [Clubic: pCloud Pass a bien été victime d'une cyberattaque](https://www.clubic.com/actualite-641488-pcloud-pass-a-bien-ete-victime-d-une-cyberattaque-l-editeur-assure-que-vos-mots-de-passe-sont-en-securite.html)
