@@ -5,7 +5,6 @@ date: 2026-12-02T02:56:00+01:00
 category: noticias
 tags: [WhatsApp, iPhone, iOS, Apple, actualización, malware, DarkSword]
 author: Redacción
-featured: true
 photo: "File:Whatsapp app icon on smartphone screen (perspective render) (49897226177).jpg"
 imageAlt: "Icono de WhatsApp en la pantalla de un móvil, la app que obligará a actualizar iOS en los iPhone vulnerables"
 ---
