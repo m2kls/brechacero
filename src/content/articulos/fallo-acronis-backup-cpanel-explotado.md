@@ -5,7 +5,6 @@ date: 2026-12-05T00:53:00+01:00
 category: vulnerabilidades
 tags: [Acronis, cPanel, Plesk, CVE-2026-87887, hosting, copias de seguridad, CISA KEV]
 author: Redacción
-featured: true
 photo: "File:Protasov Stanislav Acronis 240216 16083.jpg"
 imageAlt: "Stanislav Protasov, cofundador de Acronis, empresa cuyo plugin de copias de seguridad para cPanel tiene un fallo explotado"
 ---
