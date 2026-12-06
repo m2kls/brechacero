@@ -5,7 +5,6 @@ date: 2026-12-06T00:54:00+01:00
 category: noticias
 tags: [Google Chrome, P-256, certificados TLS, criptografía poscuántica, OpenAI, Anthropic, HTTPS]
 author: Redacción
-featured: true
 photo: "File:HTTPS and padlock in website address bar.jpg"
 imageAlt: "Candado y HTTPS en la barra de direcciones de un navegador, lo que Chrome dejará de mostrar con certificados de CA P-256"
 ---
