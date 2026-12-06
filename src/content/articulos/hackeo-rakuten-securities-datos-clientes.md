@@ -3,7 +3,6 @@ title: "Hackeo a Rakuten Securities: datos de 4,4 millones de clientes expuestos
 description: "El hackeo a Rakuten Securities expuso datos de 4,41 millones de personas desde un entorno de pruebas. La broker admite que incumplió sus normas y estudia compensar."
 date: 2026-12-06T02:55:00+01:00
 category: noticias
-featured: true
 tags: [Rakuten Securities, Rakuten, filtración de datos, Japón, inyección SQL, entorno de pruebas, broker]
 author: Redacción
 photo: "File:Rakuten Crimson House.jpg"
