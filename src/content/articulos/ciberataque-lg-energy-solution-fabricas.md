@@ -5,7 +5,6 @@ date: 2026-12-07T02:57:00+01:00
 category: noticias
 tags: [LG Energy Solution, ciberataque, ransomware, Corea del Sur, baterías, industria, KISA]
 author: Redacción
-featured: true
 photo: "File:Park1 Seoul from yeouido park.jpg"
 imageAlt: "Torres Parc.1 en Yeouido (Seúl), donde tiene su sede LG Energy Solution, víctima de un ciberataque"
 ---
