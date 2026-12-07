@@ -5,7 +5,6 @@ date: 2026-12-07T00:56:00+01:00
 category: noticias
 tags: [NSA, criptografía, inteligencia artificial, OpenAI, Anthropic, Google, criptografía poscuántica]
 author: Redacción
-featured: true
 photo: "File:National Security Agency headquarters, Fort Meade, Maryland.jpg"
 imageAlt: "Sede de la NSA en Fort Meade (Maryland), la agencia que estudia restringir la investigación criptográfica con IA"
 ---
